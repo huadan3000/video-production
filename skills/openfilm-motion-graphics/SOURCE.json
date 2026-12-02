@@ -1,0 +1,9 @@
+{
+  "repo": "openfilm/skills",
+  "commit": "702f16944c14d64a87fc5149cb865bd5c95c895f",
+  "path": "skills/motion-graphics",
+  "original_name": "motion-graphics",
+  "installed_name": "openfilm-motion-graphics",
+  "upstream_sha256": "64ec633fc49c0e8f1e572d3dfae1b7d0854c4fb89e86706ce915bc818da406aa",
+  "local_changes": "Namespaced frontmatter and local workflow integration; official body preserved."
+}

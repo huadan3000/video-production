@@ -1,0 +1,7 @@
+interface:
+  display_name: "阿蛋视频封面"
+  short_description: "提炼视频钩子，按手绘贴纸版式制作真人抠图与主题背景结合的完整封面"
+  brand_color: "#FFEBAC"
+  default_prompt: "使用 $adan-video-cover 为这条视频制作真人贴纸、手绘大标题和主题背景结合的完整封面 PNG。"
+policy:
+  allow_implicit_invocation: true

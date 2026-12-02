@@ -1,0 +1,202 @@
+{
+  "canvas": {
+    "w": 1086,
+    "h": 1448,
+    "aspect": "3:4"
+  },
+  "measurement_note": "Percentages were taken from the tutorial covers' inner 3:4 frame after deducting Polaroid chrome, red badges, bottom red captions and English handwriting. They scale directly to 1086x1448.",
+  "font": {
+    "preferred_file": "fonts/UnboundedSans.ttf",
+    "name": "无界黑 Unbounded Sans",
+    "license": "SIL Open Font License 1.1",
+    "license_file": "fonts/OFL.txt",
+    "source": "https://github.com/maoken-fonts/unbounded-sans",
+    "visual_height_over_size": 0.76,
+    "visual_width_over_size_han": 1.0,
+    "license_note": "Bundled Unbounded Sans is redistributable under SIL OFL 1.1. Starting size estimates in the renderer still use ~0.70 visual-height units as a first guess, then fit to the safety boxes."
+  },
+  "text_effect": {
+    "type": "hard_drop_shadow_only",
+    "stroke": false,
+    "stroke_note": "The top and left of yellow and white glyphs sit on the background with antialiasing only. Do not use PIL stroke_width as a uniform black outline.",
+    "shadow": {
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1.0,
+      "blur_px": 0,
+      "direction": "down-right",
+      "offset_ratio_of_visual_height": 0.067,
+      "offset_ratio_of_font_size": 0.047,
+      "formula": "ox = oy = max(2, round(font_size * 0.047))",
+      "offset_on_1086_for_typical_title": 15
+    },
+    "yellow_fill": [
+      254,
+      221,
+      0
+    ],
+    "yellow_hex": "#FEDD00",
+    "white_fill": [
+      255,
+      255,
+      255
+    ],
+    "white_hex": "#FFFFFF",
+    "same_treatment_yellow_and_white": true,
+    "rotation_deg": 0
+  },
+  "person_border": {
+    "type": "uniform_white_stroke",
+    "shadow": false,
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "thickness_ratio_of_canvas_width": 0.0296,
+    "thickness_px_on_1086": 32
+  },
+  "safety": {
+    "x_ratio": 0.08,
+    "y_ratio": 0.07
+  },
+  "background": {
+    "sijiao_dieya": "Fill the canvas with the original photo, registered to the sticker. No beautify, recolor, or upscale (1.5% cover-fit cap). On a close-up, the photo+sticker may shift down to reveal wall/ceiling above the hair so large type has room; never leave a second face in the gap.",
+    "xingxing_zuoyou": "Use the original photo as background; heavily blur and darken the type side. Mask out the registered subject so a second blurred face does not appear. Move the sticker into the right opening / right half."
+  },
+  "default_copy": {
+    "四角构图": {
+      "title": "四角构图",
+      "subtitle": null,
+      "split": [
+        "四",
+        "角",
+        "构",
+        "图"
+      ]
+    },
+    "叠压构图": {
+      "title": "叠压构图",
+      "subtitle": "叠压构图技巧"
+    },
+    "「型构图": {
+      "title": "「型构图",
+      "subtitle": "结构法",
+      "vertical": "「型构图",
+      "bottom": "结构法"
+    },
+    "左右式排版": {
+      "title": "左右式排版",
+      "subtitle": "结构技巧方法"
+    }
+  },
+  "layouts": {
+    "四角构图": {
+      "person": "Cover-fit, centered; on a close-up shift down so the hairline (including the white outline) sits around 12–16% of canvas height.",
+      "title_fill_color": "yellow",
+      "single_char_visual_height_ratio": 0.16,
+      "single_char_font_size_px": 331,
+      "margins_pct": {
+        "left": 13.0,
+        "right": 17.0,
+        "top": 8.0,
+        "bottom": 12.0
+      },
+      "corner_cells_pct": {
+        "TL": [
+          8,
+          7,
+          38,
+          32
+        ],
+        "TR": [
+          62,
+          7,
+          92,
+          32
+        ],
+        "BL": [
+          8,
+          68,
+          42,
+          93
+        ],
+        "BR": [
+          58,
+          68,
+          92,
+          93
+        ]
+      },
+      "multi_char_rule": "One character per corner uses 16%H visual height. Multi-character corners grow as large as the cell allows, horizontal, wording unchanged. Do not cover 五官.",
+      "gap_ratio": 0.06
+    },
+    "叠压构图": {
+      "layer_order": [
+        "原片背景",
+        "主标题（人物后）",
+        "人物贴纸",
+        "副标题/中行/钩子（最前）"
+      ],
+      "main_title": {
+        "fill": "yellow",
+        "visual_height_ratio_when_4_han": 0.16,
+        "font_size_when_4_han_px": 327,
+        "side_margin_ratio": 0.07,
+        "top_ratio": 0.07,
+        "overlap_rule": "At most the lower ~28% of each main-title glyph tucks behind the hair/outline; at least ~70% of each glyph must remain visible at 270px."
+      },
+      "subtitle": {
+        "fill": "white",
+        "visual_height_ratio": 0.095,
+        "font_size_px": 196,
+        "top_of_fill_ratio": 0.76,
+        "placement": "Horizontal across the torso/shoulders, never over the face (hairline to chin)."
+      }
+    },
+    "「型构图": {
+      "left_column": {
+        "left_ratio": 0.06,
+        "width_ratio": 0.22,
+        "char_visual_height_ratio_when_4": 0.17,
+        "font_size_when_4_px": 330,
+        "vertical_gap_ratio": 0.1,
+        "fill_from_top_ratio": 0.08,
+        "to_just_above_bottom_bar": true,
+        "note": "Fill the vertical column. A numeric typographic unit stays one horizontal run and shrinks to the column width."
+      },
+      "bottom_bar": {
+        "visual_height_ratio": 0.17,
+        "font_size_when_3_px": 330,
+        "left_align_to_column": true,
+        "bottom_margin_ratio": 0.07
+      },
+      "person": "Fill the right opening (from the column's right edge to the canvas right, from the top to the bottom bar). Crop as needed; keep 五官 intact."
+    },
+    "左右式排版": {
+      "split": "50/50",
+      "main_title": {
+        "fill": "yellow",
+        "side": "left",
+        "vertical": true,
+        "char_visual_height_ratio_when_5": 0.112,
+        "font_size_when_5_px": 231,
+        "left_ratio": 0.07,
+        "top_ratio": 0.07,
+        "vertical_gap_ratio": 0.1,
+        "fill_left_column_height": true
+      },
+      "subtitle": {
+        "fill": "white",
+        "vertical": true,
+        "size_ratio_of_main": 0.65,
+        "placed_to_the_right_of_main_still_in_left_half": true,
+        "note": "The white subtitle sits at the mid-lower right of the main title, not top-aligned with it."
+      },
+      "person": "Fill the right half; shrink only, crop as needed. 五官 stay in the right half; a slight midline overflow is allowed. Do not scale the whole figure down to ~0.46 to fit uncropped."
+    }
+  }
+}

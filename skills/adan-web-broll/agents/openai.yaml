@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿蛋网页 B-roll"
+  short_description: "网页与软件页面的透视聚焦、手绘圈重点和跟随标注，重点不明时先弹窗询问"
+  default_prompt: "使用 $adan-web-broll，按口播把这张网页截图做成透视聚焦、圈重点的动态 B-roll；重点不明确时先弹窗问我。"

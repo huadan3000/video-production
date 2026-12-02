@@ -1,0 +1,9 @@
+{
+  "repo": "openfilm/skills",
+  "commit": "702f16944c14d64a87fc5149cb865bd5c95c895f",
+  "path": "skills/screen-demo",
+  "original_name": "screen-demo",
+  "installed_name": "openfilm-screen-demo",
+  "upstream_sha256": "f831c43483983e4d1e2159b50de38d7ed455750057f862a1fe35ff5cf667f957",
+  "local_changes": "Namespaced frontmatter and local workflow integration; official body preserved."
+}

@@ -1,0 +1,9 @@
+{
+  "repo": "openfilm/skills",
+  "commit": "702f16944c14d64a87fc5149cb865bd5c95c895f",
+  "path": "skills/replicate",
+  "original_name": "replicate",
+  "installed_name": "openfilm-replicate",
+  "upstream_sha256": "ad1a37ac1e97ab5312ae872a1de717cd111c8652ed6c3ab0098cd42d0641cb8c",
+  "local_changes": "Namespaced frontmatter and local workflow integration; official body preserved."
+}
