@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿蛋界面交互动效"
+  short_description: "用真实截图和录屏制作打字、圈选、拖拽、多窗口与跟随口播的演示片段"
+  default_prompt: "用 $adan-screen-demo 根据口播和真实界面制作交互插镜，先预览再接回剪辑。"

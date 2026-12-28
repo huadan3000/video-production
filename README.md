@@ -17,7 +17,7 @@
 | 完整剪辑与口播 | `adan-video-edit`、`ai-jian-koubo`、`jianying-editor`、`video-use` |
 | 封面 | `adan-video-cover`、`adan-realistic-cover`、`adan-cover-four-layouts` |
 | 字幕 | `bri-video-srt`，以及完整剪辑 Skill 的字幕规则 |
-| B-roll 与屏幕演示 | `adan-broll`、`adan-web-broll`、`openfilm-screen-demo` |
+| B-roll 与屏幕演示 | `adan-broll`、`adan-web-broll`、[阿蛋界面交互动效](skills/adan-screen-demo/SKILL.md)、`openfilm-screen-demo` |
 | 动效 | `openfilm-motion-graphics`、`motion-graphics`、`motioncraft`、`video-shotcraft`、`manim-video`、`remotion-best-practices` |
 | 音效与画面包装 | `sfx-bgm-style`、`koubo-vfx-style`，以及 `drafts/` 中对应草稿 |
 
